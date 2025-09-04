@@ -8,13 +8,11 @@
   <link rel="stylesheet" href="style.css"/>
 </head>
 <body>
-  <!-- Top Notification (optional) -->
   <div class="topbar">
     ✨ New: Voice translate & smart itinerary builder just launched.
     <a href="#features">See what’s new →</a>
   </div>
 
-  <!-- Header / Navbar -->
   <header class="site-header">
     <div class="container header-row">
       <a class="brand" href="#">
@@ -29,16 +27,16 @@
       </nav>
 
       <div class="header-ctas">
+        <button id="google-signin-btn" class="btn primary">Sign in with Google</button>
         <button id="theme-toggle" class="icon-btn" aria-label="Toggle theme">🌙</button>
         <a class="btn ghost" href="#demo">Live Demo</a>
-        <a class="btn primary" href="#get-started">Get Started</a>
+        <a class="btn" href="translator.html">Translator</a>
         <button class="hamburger" aria-label="Open menu">
           <span></span><span></span><span></span>
         </button>
       </div>
     </div>
 
-    <!-- Mobile Drawer -->
     <div class="mobile-drawer" id="mobile-drawer" aria-hidden="true">
       <nav>
         <a href="#features" class="mobile-link">Features</a>
@@ -53,7 +51,6 @@
     <div class="drawer-backdrop" id="drawer-backdrop"></div>
   </header>
 
-  <!-- Hero -->
   <section class="hero section">
     <div class="container hero-grid">
       <div class="hero-copy">
@@ -87,7 +84,6 @@
         </div>
       </div>
 
-      <!-- Product Mock -->
       <div class="hero-visual">
         <div class="browser">
           <div class="browser-chrome">
@@ -139,18 +135,6 @@
     </div>
   </section>
 
-  <!-- Logos
-  <section class="logos">
-    <div class="container logos-row">
-      <span class="logo-chip">Product Hunt</span>
-      <span class="logo-chip">Skyscanner Labs</span>
-      <span class="logo-chip">Nomad List</span>
-      <span class="logo-chip">Hacker News</span>
-      <span class="logo-chip">Indie Hackers</span>
-    </div>
-  </section> -->
-
-  <!-- Features -->
   <section id="features" class="section">
     <div class="container">
       <div class="section-head">
@@ -193,7 +177,6 @@
     </div>
   </section>
 
-  <!-- How it works -->
   <section id="how" class="section alt">
     <div class="container">
       <div class="section-head">
@@ -220,7 +203,6 @@
     </div>
   </section>
 
-  <!-- FAQ -->
   <section id="faq" class="section alt">
     <div class="container">
       <div class="section-head">
@@ -244,7 +226,6 @@
     </div>
   </section>
 
-  <!-- Footer -->
   <footer class="site-footer">
     <div class="container footer-grid">
       <div>
@@ -278,7 +259,11 @@
     </div>
   </footer>
 
+  <script src="https://www.gstatic.com/firebasejs/9.6.7/firebase-app-compat.js"></script>
+  <script src="https://www.gstatic.com/firebasejs/9.6.7/firebase-auth-compat.js"></script>
+  <script src="firebase-config.js"></script>
+  <script src="auth.js"></script>
+  
   <script src="script.js"></script>
 </body>
 </html>
-
